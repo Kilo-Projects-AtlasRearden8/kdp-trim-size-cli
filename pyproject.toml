@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-trim"
+version = "1.0.0"
+description = "Choose KDP print trim sizes and calculate spine width from page count and paper type."
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+kdp-trim = "kdp_trim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kdp_trim*"]

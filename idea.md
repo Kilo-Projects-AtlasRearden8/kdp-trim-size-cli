@@ -1,0 +1,6 @@
+Problem: Indie authors self-publishing paperbacks on Amazon KDP must pick a print trim size and calculate an exact spine width for their cover file, but they have no KDP-specific tool; one realistic example is Dylan Asdale publishing "The Massive AI Manual" as a 6 x 9 inch paperback and needing to know that 300 pages on white paper requires a 0.676 inch spine before uploading his cover.
+Who: Indie and self-published authors and micro-presses publishing paperbacks on Amazon KDP, such as Dylan Asdale / Asdale Dynamics, LLC.
+Today: They guess trim sizes or reuse generic publisher/printer spreadsheets (IngramSpark/Lulu) built for different paper stocks, which hurts because KDP rejects cover files with wrong spine widths, spine text creeps onto the front or back cover, and each error costs money and weeks on proof copies.
+Alternatives: Amazon KDP's help docs publish the per-page thickness factors but offer no calculator, no saved projects, and no export; IngramSpark and Lulu spine calculators use their own paper factors, so their results are wrong for KDP books.
+Why this wins: It uses KDP's exact factors (white 0.002252, cream 0.0025, groundwood 0.00235, premium color 0.002347 in per page), stores book projects in local JSON, exports CSV, runs fully offline with no API keys, and is tested end to end with plain-English beginner output.
+VERDICT: BUILD
