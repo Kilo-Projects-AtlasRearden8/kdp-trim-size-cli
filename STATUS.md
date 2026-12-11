@@ -11,9 +11,10 @@ Files:
 - `kdp_trim/__init__.py`, `pyproject.toml` (console script `kdp-trim`)
 - `tests/test_calculations.py`, `tests/test_storage.py`, `tests/test_cli.py` — 23 tests
 - `LICENSE` — MIT, Copyright (c) 2026 Asdale Dynamics, LLC
-- `README.md` — Usage section with copy-paste commands, credits Asdale Dynamics, LLC
+- `README.md` — Usage section with copy-paste commands, step-by-step beginner walkthrough, credits Asdale Dynamics, LLC
 - `idea.md` — quality-gate idea record, VERDICT: BUILD
 - `STATUS.md` — this file
+- `.gitignore`
 
 ## How to run
 
@@ -33,9 +34,11 @@ Without installing: `python3 -m kdp_trim.cli <command> ...`
 - `python3 -m pytest`: 23 passed, offline
 - Manual CLI smoke test: spine, cover, add, list, export all ran correctly (spine 300pp white = 0.676 in; 6x9x300 white cover = 12.926 x 9.25 in)
 - Editable install in an isolated venv works; `kdp-trim` entry point available
+- No stubs, TODOs, or placeholder content; no secrets or API keys in any file
 
 ## Known gaps
 
 - Trim-size page ranges are approximate (same min/max shown for all sizes); true KDP maximums vary by trim, ink, and paper
 - KDP paperbacks only; no hardcover, IngramSpark, or Lulu support
 - No GUI; CLI only
+- `--version` flag not implemented
